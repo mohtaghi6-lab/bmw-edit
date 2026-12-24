@@ -90,7 +90,7 @@ object CommandRouter {
         // Speech recognizers often return the English prefix as "Hey Jarvis".
         // After removing the wake word, discard the now-orphaned greeting so a
         // bare wake phrase opens push-to-talk instead of being sent to the AI.
-        t = t.replace(Regex("^\\\\s*(hey|hi|hello)\\\\s+"), " ")
+        t = t.replace(Regex("^\\s*(hey|hi|hello)\\s+"), " ")
         return t.trim().trimStart('،', ',').trim()
     }
 
