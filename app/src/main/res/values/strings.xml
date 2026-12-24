@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persian is the primary language. Every UI / voice string lives here (renderers read them through UiText). -->
+<resources>
+    <string name="app_name">MRT1</string>
+
+    <!-- calendar -->
+    <string name="jalali_months">فروردین|اردیبهشت|خرداد|تیر|مرداد|شهریور|مهر|آبان|آذر|دی|بهمن|اسفند</string>
+    <string name="weekdays">یکشنبه|دوشنبه|سه‌شنبه|چهارشنبه|پنجشنبه|جمعه|شنبه</string>
+
+    <!-- generic -->
+    <string name="na">--</string>
+    <string name="unknown">نامشخص</string>
+    <string name="list_sep">"، "</string>
+    <string name="src_demo">نمایشی</string>
+    <string name="unit_kmh">کیلومتر/ساعت</string>
+    <string name="unit_mph">مایل/ساعت</string>
+    <string name="unit_rpm_x1000">دور در دقیقه ×۱۰۰۰</string>
+    <string name="unit_km">کیلومتر</string>
+    <string name="unit_mi">مایل</string>
+    <string name="unit_volt">ولت</string>
+
+    <!-- dashboard labels -->
+    <string name="lbl_speed">سرعت</string>
+    <string name="lbl_rpm">دور موتور</string>
+    <string name="lbl_fuel">سوخت</string>
+    <string name="lbl_coolant">دمای موتور</string>
+    <string name="lbl_battery">باتری خودرو</string>
+    <string name="lbl_trip">سفر</string>
+    <string name="lbl_outside">دمای بیرون</string>
+    <string name="demo_banner">حالت نمایشی — داده‌ها واقعی نیستند</string>
+
+    <!-- status bar -->
+    <string name="st_gps">GPS</string>
+    <string name="st_gps_fix">فعال</string>
+    <string name="st_gps_search">جستجو</string>
+    <string name="st_off">خاموش</string>
+    <string name="st_no_perm">بدون مجوز</string>
+    <string name="st_internet">اینترنت</string>
+    <string name="st_bt">بلوتوث</string>
+    <string name="st_can">CAN</string>
+    <string name="can_live">متصل</string>
+    <string name="can_waiting">منتظر داده</string>
+    <string name="can_searching">در حال جستجو</string>
+    <string name="can_stale">قطع شده</string>
+    <string name="can_unavailable">در دسترس نیست</string>
+    <string name="can_disabled">غیرفعال</string>
+
+    <!-- CAN reasons -->
+    <string name="can_reason_searching">در حال جستجوی برنامه‌ها و درگاه‌های CAN…</string>
+    <string name="can_reason_disabled">در تنظیمات، منبع CAN روی «هیچ‌کدام» است.</string>
+    <string name="can_reason_no_source">هیچ برنامه CAN شناخته‌شده (xygala / microntek / syu / hiworld …)، درگاه سریال خوانا، دستگاه USB سریال یا SocketCAN بدون روت پیدا نشد.</string>
+    <string name="can_reason_listening">برنامه CAN دستگاه پیدا شد و پیام‌هایش شنیده می‌شود، اما هنوز داده قابل‌فهمی نرسیده است. اگر کادر CAN دستگاه «Disconnected» نشان می‌دهد، داده‌ای هم منتشر نمی‌شود.</string>
+    <string name="can_reason_live">داده CAN دریافت می‌شود.</string>
+    <string name="can_reason_stale">داده CAN قبلاً می‌رسید ولی بیش از ۱۰ ثانیه است قطع شده.</string>
+    <string name="can_reason_error">ثبت گیرنده CAN با خطا روبه‌رو شد؛ جزئیات در گزارش برنامه.</string>
+
+    <!-- centre indicators -->
+    <string name="ind_doors">درها</string>
+    <string name="ind_lights">چراغ</string>
+    <string name="ind_highbeam">نور بالا</string>
+    <string name="ind_brake">ترمز</string>
+    <string name="ind_belt">کمربند</string>
+    <string name="ind_parkbrake">ترمز دستی</string>
+    <string name="ind_reverse">دنده عقب</string>
+    <string name="ind_engine">موتور</string>
+    <string name="door_fl">در جلو چپ</string>
+    <string name="door_fr">در جلو راست</string>
+    <string name="door_rl">در عقب چپ</string>
+    <string name="door_rr">در عقب راست</string>
+    <string name="trunk">صندوق عقب</string>
+    <string name="hood">کاپوت</string>
+
+    <!-- orb -->
+    <string name="orb_name">MRT / JARVIS</string>
+    <string name="orb_hint_idle">برای صحبت لمس کنید</string>
+    <string name="orb_hint_listening">در حال شنیدن…</string>
+    <string name="orb_hint_thinking">در حال پردازش…</string>
+    <string name="orb_hint_speaking">در حال پاسخ…</string>
+    <string name="orb_hint_wake">منتظر «MRT» یا «جارویس»…</string>
+
+    <!-- voice replies (real data only) -->
+    <string name="reply_src_gps">" (منبع: GPS)"</string>
+    <string name="reply_src_demo">" (داده نمایشی)"</string>
+    <string name="reply_speed">سرعت خودرو %1$s کیلومتر بر ساعت است.</string>
+    <string name="reply_speed_mi">سرعت خودرو %1$s مایل بر ساعت است.</string>
+    <string name="reply_speed_na">اطلاعات سرعت در دسترس نیست.</string>
+    <string name="reply_rpm">دور موتور %1$s دور در دقیقه است.</string>
+    <string name="reply_rpm_na">اطلاعات دور موتور در دسترس نیست.</string>
+    <string name="reply_fuel">سوخت باک %1$s درصد است.</string>
+    <string name="reply_fuel_na">اطلاعات سوخت در دسترس نیست.</string>
+    <string name="reply_coolant">دمای موتور %1$s درجه است.</string>
+    <string name="reply_coolant_na">اطلاعات دمای موتور در دسترس نیست.</string>
+    <string name="reply_battery">ولتاژ باتری خودرو %1$s ولت است.</string>
+    <string name="reply_battery_na">اطلاعات ولتاژ باتری خودرو در دسترس نیست.</string>
+    <string name="reply_outside">دمای بیرون %1$s درجه است.</string>
+    <string name="reply_outside_na">اطلاعات دمای بیرون در دسترس نیست.</string>
+    <string name="reply_trip">مسافت این سفر %1$s کیلومتر است.</string>
+    <string name="reply_trip_mi">مسافت این سفر %1$s مایل است.</string>
+    <string name="reply_trip_na">اطلاعات مسافت سفر در دسترس نیست.</string>
+    <string name="reply_doors_na">اطلاعات درها در دسترس نیست.</string>
+    <string name="reply_doors_closed">همه درها، صندوق و کاپوت بسته‌اند.</string>
+    <string name="reply_doors_closed_partial">درهایی که اطلاعاتشان در دسترس است بسته‌اند.</string>
+    <string name="reply_doors_open">باز است: %1$s.</string>
+    <string name="reply_belt_na">اطلاعات کمربند ایمنی در دسترس نیست.</string>
+    <string name="reply_belt_open">کمربند ایمنی بسته نیست.</string>
+    <string name="reply_belt_ok">کمربند ایمنی بسته است.</string>
+    <string name="reply_lights_na">اطلاعات چراغ‌ها در دسترس نیست.</string>
+    <string name="reply_lights_on">چراغ‌ها روشن هستند.</string>
+    <string name="reply_lights_high">چراغ‌ها روشن و نور بالا فعال است.</string>
+    <string name="reply_lights_off">چراغ‌ها خاموش هستند.</string>
+    <string name="reply_engine_na">اطلاعات وضعیت موتور در دسترس نیست.</string>
+    <string name="reply_engine_on">موتور روشن است.</string>
+    <string name="reply_engine_off">موتور خاموش است.</string>
+    <string name="reply_status">وضعیت خودرو: %1$s.</string>
+    <string name="reply_status_na">هیچ داده واقعی از خودرو در دسترس نیست.</string>
+    <string name="status_part_speed">سرعت %1$s کیلومتر بر ساعت</string>
+    <string name="status_part_rpm">دور موتور %1$s</string>
+    <string name="status_part_coolant">دمای موتور %1$s درجه</string>
+    <string name="status_part_fuel">سوخت %1$s درصد</string>
+    <string name="status_part_battery">باتری %1$s ولت</string>
+    <string name="reply_can_live">ارتباط CAN برقرار است و داده دریافت می‌شود.</string>
+    <string name="reply_can_disabled">CAN در تنظیمات غیرفعال است.</string>
+    <string name="reply_can_na">CAN در دسترس نیست. %1$s</string>
+    <string name="reply_time">ساعت %1$s است.</string>
+    <string name="reply_date">امروز %1$s است.</string>
+    <string name="reply_greeting">سلام! من MRT هستم. در خدمتم.</string>
+    <string name="reply_empty">چیزی نشنیدم. دوباره بگویید.</string>
+    <string name="reply_settings">تنظیمات باز شد.</string>
+    <string name="reply_home">صفحه اصلی.</string>
+    <string name="reply_diag">صفحه عیب‌یابی باز شد.</string>
+    <string name="reply_media_done">انجام شد.</string>
+    <string name="reply_nav">مسیریابی به %1$s.</string>
+    <string name="reply_nav_none">برنامه مسیریابی روی دستگاه پیدا نشد.</string>
+    <string name="reply_map">نقشه باز شد.</string>
+    <string name="reply_wake_on">کلمه بیدارباش فعال شد. این حالت مصرف پردازنده را بالا می‌برد.</string>
+    <string name="reply_wake_off">کلمه بیدارباش غیرفعال شد.</string>
+    <string name="reply_voice_louder">صدای دستیار بلندتر شد.</string>
+    <string name="reply_voice_quieter">صدای دستیار آهسته‌تر شد.</string>
+    <string name="reply_ai_off">پاسخ به سؤال‌های عمومی به هوش مصنوعی نیاز دارد که در تنظیمات خاموش است.</string>
+    <string name="reply_ai_no_key">برای سؤال‌های عمومی، کلید OpenAI را در تنظیمات وارد کنید.</string>
+    <string name="reply_ai_no_net">اینترنت در دسترس نیست؛ فقط فرمان‌های خودرو و دستگاه کار می‌کنند.</string>
+    <string name="reply_ai_error">پاسخ هوش مصنوعی دریافت نشد: %1$s</string>
+    <string name="reply_no_stt">سرویس تشخیص گفتار روی این دستگاه نصب نیست. برای فارسی، برنامه Google یا یک تشخیص‌دهنده گفتار فارسی نصب کنید. با نگه داشتن دکمه MRT می‌توانید فرمان را تایپ کنید.</string>
+    <string name="reply_no_tts">موتور تبدیل متن به گفتار فارسی روی دستگاه نیست؛ پاسخ‌ها فقط نوشته می‌شوند.</string>
+    <string name="reply_no_mic">اجازه میکروفون داده نشده است.</string>
+
+    <!-- AI -->
+    <string name="ai_system_prompt">تو MRT (جارویس) هستی، دستیار صوتی فارسی‌زبان داخل خودروی پژو پارس. کوتاه (حداکثر سه جمله)، مؤدب و دقیق به فارسی پاسخ بده و اعداد را با ارقام فارسی بنویس. هرگز داده خودرو را از خودت نساز؛ فقط از داده‌های زیر استفاده کن و اگر مقداری «نامشخص» است همین را بگو. ایمنی راننده اولویت اول است.\nزمان فعلی: %1$s\nداده‌های فعلی خودرو:\n%2$s</string>
+
+    <!-- diagnostics -->
+    <string name="diag_title">عیب‌یابی MRT1</string>
+    <string name="diag_back">بازگشت</string>
+    <string name="diag_record">ضبط ۳ دقیقه</string>
+    <string name="diag_record_stop">توقف ضبط (%1$s، %2$s پیام)</string>
+    <string name="diag_export">ذخیره و اشتراک</string>
+    <string name="diag_clear_log">پاک کردن گزارش</string>
+    <string name="diag_touch_hint">برای آزمون لمس، صفحه را لمس کنید</string>
+    <string name="diag_touch">لمس: x=%1$s y=%2$s (خام x=%3$s) — تعداد %4$s</string>
+    <string name="diag_col_can">CAN</string>
+    <string name="diag_col_msgs">پیام‌ها و ضبط</string>
+    <string name="diag_col_system">دستگاه و گزارش برنامه</string>
+    <string name="diag_never">هرگز</string>
+    <string name="diag_ago">%1$s ثانیه پیش</string>
+    <string name="diag_none">—</string>
+    <string name="diag_can_state">وضعیت</string>
+    <string name="diag_can_reason">توضیح</string>
+    <string name="diag_can_provider">منبع</string>
+    <string name="diag_can_protocol">پروتکل</string>
+    <string name="diag_can_service">سرویس‌ها / گیرنده‌های برنامه CAN</string>
+    <string name="diag_can_last">آخرین پیام</string>
+    <string name="diag_can_counts">پیام / دریافت مفید / ارسال / خطا</string>
+    <string name="diag_can_counts_v">%1$s / %2$s / %3$s / %4$s</string>
+    <string name="diag_can_actions">تعداد Action های شنیده‌شده</string>
+    <string name="diag_can_decoded">آخرین مقادیر رمزگشایی‌شده</string>
+    <string name="diag_can_raw">آخرین داده خام (extras / hex)</string>
+    <string name="diag_can_packages">برنامه‌های CAN پیدا‌شده</string>
+    <string name="diag_can_components">اجزای exported</string>
+    <string name="diag_can_dev">درگاه‌های /dev</string>
+    <string name="diag_can_usb">دستگاه‌های USB</string>
+    <string name="diag_can_socketcan">SocketCAN</string>
+    <string name="diag_capture">ضبط CAN</string>
+    <string name="diag_capture_on">در حال ضبط — %1$s مانده، %2$s پیام</string>
+    <string name="diag_capture_off">خاموش (دکمه «ضبط ۳ دقیقه»)</string>
+    <string name="diag_export_last">آخرین خروجی</string>
+    <string name="diag_recent">پیام‌های اخیر</string>
+    <string name="diag_no_msgs">هنوز پیامی دریافت نشده.</string>
+    <string name="diag_props">ویژگی‌های سیستم (ro.*)</string>
+    <string name="diag_log">گزارش برنامه</string>
+    <string name="diag_log_empty">خالی</string>
+
+    <!-- STT errors -->
+    <string name="stt_no_match">متوجه نشدم؛ دوباره بگویید.</string>
+    <string name="stt_network">تشخیص گفتار این دستگاه به اینترنت نیاز دارد و در دسترس نیست.</string>
+    <string name="stt_busy">میکروفون یا سرویس گفتار مشغول است.</string>
+    <string name="stt_failed">تشخیص گفتار ممکن نشد.</string>
+
+    <!-- main / dialogs -->
+    <string name="ok">تأیید</string>
+    <string name="cancel">انصراف</string>
+    <string name="later">بعداً</string>
+    <string name="save">ذخیره</string>
+    <string name="saved">ذخیره شد.</string>
+    <string name="delete">حذف</string>
+    <string name="type_command_title">فرمان نوشتاری به MRT</string>
+    <string name="type_command_hint">مثلاً: سرعت چنده؟</string>
+    <string name="overlay_title">اجازه «نمایش روی برنامه‌های دیگر»</string>
+    <string name="overlay_message">اندروید ۱۰ اجازه نمی‌دهد برنامه‌ها بعد از روشن شدن دستگاه خودشان باز شوند. با دادن اجازه «نمایش روی برنامه‌های دیگر» (Display over other apps)، MRT1 می‌تواند هنگام روشن شدن خودرو مستقیم باز شود. بدون این اجازه فقط یک اعلان «برای باز کردن لمس کنید» نمایش داده می‌شود. این اجازه برای کشیدن چیزی روی برنامه‌های دیگر استفاده نمی‌شود.</string>
+    <string name="overlay_open">باز کردن تنظیمات اجازه</string>
+    <string name="overlay_unavailable">صفحه این اجازه در این دستگاه پیدا نشد.</string>
+    <string name="overlay_granted">اجازه «نمایش روی برنامه‌های دیگر» داده شده؛ اجرای خودکار مستقیم کار می‌کند.</string>
+    <string name="overlay_missing">اجازه «نمایش روی برنامه‌های دیگر» داده نشده؛ هنگام روشن شدن فقط اعلان نمایش داده می‌شود.</string>
+    <string name="notif_channel">اجرای خودکار MRT1</string>
+    <string name="notif_tap_to_open">برای باز کردن داشبورد لمس کنید</string>
+    <string name="export_failed">ذخیره خروجی ناموفق بود؛ جزئیات در گزارش برنامه.</string>
+    <string name="export_saved">ذخیره شد: %1$s</string>
+
+    <!-- settings -->
+    <string name="settings_title">تنظیمات MRT1</string>
+    <string name="set_general">عمومی</string>
+    <string name="set_start_on_boot">اجرا هنگام روشن شدن دستگاه</string>
+    <string name="set_start_on_boot_desc">برای اجرای مستقیم، اجازه «نمایش روی برنامه‌های دیگر» لازم است.</string>
+    <string name="set_as_home">استفاده به‌عنوان صفحه اصلی (Launcher)</string>
+    <string name="set_as_home_desc">بعد از روشن کردن، با دکمه Home گزینه MRT1 را انتخاب کنید. بعضی مانیتورها اجازه تغییر Home را نمی‌دهند.</string>
+    <string name="set_fullscreen">تمام‌صفحه (پنهان کردن نوارهای سیستم)</string>
+    <string name="set_brightness_system">روشنایی طبق تنظیم سیستم</string>
+    <string name="set_brightness">روشنایی صفحه در MRT1</string>
+    <string name="set_accent">رنگ تأکیدی</string>
+    <string name="accent_blue">آبی یخی</string>
+    <string name="accent_cyan">فیروزه‌ای</string>
+    <string name="accent_amber">کهربایی</string>
+    <string name="accent_champagne">شامپاینی</string>
+    <string name="set_vehicle">خودرو</string>
+    <string name="set_model">مدل خودرو</string>
+    <string name="model_pars">پژو پارس ۱۳۹۲/۱۳۹۳ (داشبورد جدید)</string>
+    <string name="set_can_provider">منبع CAN</string>
+    <string name="can_auto">خودکار</string>
+    <string name="can_none">هیچ‌کدام</string>
+    <string name="set_can_protocol">پروتکل: %1$s</string>
+    <string name="set_units">واحد</string>
+    <string name="units_km">کیلومتر</string>
+    <string name="units_mi">مایل</string>
+    <string name="set_gps_speed">سرعت از GPS وقتی CAN نیست</string>
+    <string name="set_gps_speed_desc">سرعت و مسافت سفر از GPS واقعی دستگاه، با برچسب «GPS».</string>
+    <string name="set_redline">خط قرمز دور موتور</string>
+    <string name="set_reset_trip">صفر کردن مسافت سفر</string>
+    <string name="trip_reset_done">مسافت سفر صفر شد.</string>
+    <string name="set_mirror_touch">قرینه کردن افقی لمس (فقط در MRT1)</string>
+    <string name="set_mirror_touch_desc">فقط اگر لمس چپ و راست در MRT1 جابه‌جا است روشن کنید. روی برنامه‌های دیگر و پنجره‌های گفت‌وگو اثر ندارد. با صفحه عیب‌یابی امتحان کنید.</string>
+    <string name="set_steering">کلیدهای فرمان برای MRT</string>
+    <string name="set_steering_desc">فقط وقتی MRT1 جلوی صفحه است: کلید صدا/تلفن، دستیار را فعال می‌کند و کلیدهای پخش به برنامه موسیقی برگردانده می‌شوند. آزمایشی.</string>
+    <string name="set_voice">دستیار صوتی</string>
+    <string name="set_language">زبان</string>
+    <string name="lang_fa">فارسی (fa-IR)</string>
+    <string name="stt_installed">تشخیص گفتار: نصب است (پشتیبانی از فارسی به برنامه نصب‌شده بستگی دارد).</string>
+    <string name="stt_missing">تشخیص گفتار: روی دستگاه نصب نیست.</string>
+    <string name="tts_not_ready">گفتار: موتور TTS آماده نیست.</string>
+    <string name="tts_fa_ok">گفتار: صدای فارسی موجود است.</string>
+    <string name="tts_fa_missing">گفتار: صدای فارسی موجود نیست؛ پاسخ‌ها نوشته می‌شوند.</string>
+    <string name="mic_test">آزمون میکروفون</string>
+    <string name="mic_level">سطح صدا: %1$s</string>
+    <string name="mic_heard">شنیده شد: «%1$s»</string>
+    <string name="tts_test">آزمون گفتار</string>
+    <string name="tts_sample">سلام، من MRT هستم. صدای من را می‌شنوید؟</string>
+    <string name="set_wake">کلمه بیدارباش «MRT / جارویس»</string>
+    <string name="set_wake_desc">گوش دادن پیوسته وقتی MRT1 جلوی صفحه است. پردازنده و میکروفون را دائم مشغول می‌کند و ممکن است بوق تشخیص گفتار پخش شود. پیش‌فرض خاموش.</string>
+    <string name="set_voice_volume">بلندی صدای دستیار</string>
+    <string name="set_ai">هوش مصنوعی (OpenAI)</string>
+    <string name="set_ai_enable">پاسخ به سؤال‌های عمومی با هوش مصنوعی</string>
+    <string name="ai_key_hint">کلید API (sk-…)</string>
+    <string name="ai_key_none">کلیدی ذخیره نشده است.</string>
+    <string name="ai_key_saved">کلید ذخیره‌شده: %1$s</string>
+    <string name="ai_key_saved_toast">کلید رمزگذاری و ذخیره شد.</string>
+    <string name="ai_key_save_failed">ذخیره کلید ناموفق بود.</string>
+    <string name="ai_key_invalid">کلید معتبر نیست.</string>
+    <string name="ai_key_note">کلید با Android Keystore (AES-GCM) رمزگذاری می‌شود و فقط روی همین دستگاه می‌ماند. هزینه درخواست‌ها با حساب OpenAI شماست.</string>
+    <string name="ai_model">مدل</string>
+    <string name="ai_model_hint">gpt-4o-mini</string>
+    <string name="ai_base">آدرس پایه API (سازگار با OpenAI)</string>
+    <string name="ai_base_hint">https://api.openai.com/v1</string>
+    <string name="ai_internet">اینترنت: %1$s</string>
+    <string name="net_ok">متصل</string>
+    <string name="net_unvalidated">متصل (تأیید‌نشده)</string>
+    <string name="net_off">قطع</string>
+    <string name="ai_test">آزمون هوش مصنوعی</string>
+    <string name="ai_test_question">در یک جمله خودت را معرفی کن.</string>
+    <string name="set_diagnostics">عیب‌یابی</string>
+    <string name="set_diag_desc">وضعیت CAN، ضبط ۳ دقیقه‌ای پیام‌ها، گزارش برنامه، مشخصات دستگاه و آزمون لمس. میان‌بر: نگه داشتن نشان CAN در داشبورد.</string>
+    <string name="open_diagnostics">باز کردن عیب‌یابی</string>
+    <string name="set_demo">حالت نمایشی</string>
+    <string name="set_demo_switch">حالت نمایشی (داده ساختگی)</string>
+    <string name="set_demo_desc">فقط برای دیدن ظاهر برنامه. وقتی روشن است بالای داشبورد «حالت نمایشی» نوشته می‌شود و هیچ داده واقعی نمایش داده نمی‌شود.</string>
+    <string name="set_about">درباره</string>
+    <string name="about_text">MRT1 نسخه %1$s — داشبورد بومی اندروید برای پژو پارس، با الهام از سبک خودروهای لوکس (بدون نشان یا دارایی تجاری BMW). فونت وزیر (OFL).</string>
+</resources>

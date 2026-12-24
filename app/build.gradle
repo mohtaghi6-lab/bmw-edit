@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.mrt.jarvis'
+    compileSdk 29
+
+    defaultConfig {
+        applicationId 'com.mrt.jarvis'
+        minSdk 28
+        targetSdk 29
+        versionCode 1
+        versionName '1.0.0'
+        // XY Auto J6.8 is 32-bit armeabi-v7a; MRT1 has no native code, so the APK is ABI-independent.
+    }
+
+    signingConfigs {
+        release {
+            // Values come from keystore.properties (git-ignored), see keystore.properties.example
+            def f = rootProject.file('keystore.properties')
+            if (f.exists()) {
+                def p = new Properties(); f.withInputStream { p.load(it) }
+                storeFile file(p['storeFile']); storePassword p['storePassword']
+                keyAlias p['keyAlias']; keyPassword p['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (rootProject.file('keystore.properties').exists()) signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions { jvmTarget = '1.8' }
+    lint { abortOnError false; checkReleaseBuilds false }
+    testOptions { unitTests.returnDefaultValues = true }
+}
+
+dependencies {
+    // No AndroidX / Jetpack: plain framework + Kotlin stdlib (keeps the APK small for a 2 GB head unit).
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20231013'   // real org.json for JVM tests (android.jar has stubs)
+}
