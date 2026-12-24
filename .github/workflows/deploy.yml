@@ -1,4 +1,4 @@
-name: Build & Deploy BMW 728Li iDrive Cockpit
+name: Build MRT1 Android App
 
 on:
   push:
@@ -7,66 +7,26 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    outputs:
-      pages_enabled: ${{ steps.pages.outcome == 'success' }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Setup Java
+        uses: actions/setup-java@v4
         with:
-          node-version: 20
-          cache: "npm"
+          distribution: temurin
+          java-version: 17
 
-      - name: Install Dependencies
-        run: npm ci || npm install --no-audit --no-fund
+      - name: Run Unit Tests and Build Release APK
+        run: bash ./gradlew --no-daemon testReleaseUnitTest assembleRelease
 
-      - name: TypeScript & Lint Check
-        run: npm run lint
-
-      - name: Build App (Auto-Matched to GitHub Repo)
-        env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-          VITE_GITHUB_OWNER: ${{ github.repository_owner }}
-          VITE_GITHUB_REPO: ${{ github.event.repository.name }}
-        run: npm run build
-
-      - name: Upload Compiled Dist Artifact
+      - name: Upload Release APK
         uses: actions/upload-artifact@v4
         with:
-          name: bmw728li-dist
-          path: ./dist
-
-      - name: Setup GitHub Pages (If Enabled in Repo)
-        id: pages
-        continue-on-error: true
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages Artifact
-        if: steps.pages.outcome == 'success'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./dist
-
-  deploy:
-    if: needs.build.outputs.pages_enabled == 'true'
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          name: MRT1-release-apk
+          path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
